@@ -1,0 +1,10 @@
+# uv settings for places where GitHub and PyPI are blocked or slow, for example China.
+# Use: uv sync --config-file install/china.toml
+
+# Python downloads
+python-install-mirror = "https://registry.npmmirror.com/-/binary/python-build-standalone"
+
+# Packages. Other mirrors: https://mirrors.aliyun.com/pypi/simple, https://pypi.mirrors.ustc.edu.cn/simple
+[[index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true

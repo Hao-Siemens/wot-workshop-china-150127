@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My first WoT app</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2rem; }
+  </style>
+</head>
+<body>
+  <h1 id="title">Loading ...</h1>
+  <p id="description"></p>
+  <ul id="properties"></ul>
+
+  <script src="wot.js"></script>
+  <script>
+    async function main() {
+      const td = await wot.getTD();
+      document.getElementById("title").textContent = td.title;
+      document.getElementById("description").textContent = td.description ?? "";
+
+      const values = await wot.readAllProperties();
+      for (const [name, property] of Object.entries(td.properties ?? {})) {
+        const item = document.createElement("li");
+        const { value, error } = values[name] ?? {};
+        item.textContent = `${property.title ?? name}: ${error ?? value} ${property.unit ?? ""}`;
+        document.getElementById("properties").append(item);
+      }
+    }
+    main().catch((error) => {
+      document.getElementById("title").textContent = "Something went wrong";
+      document.getElementById("description").textContent = error.message;
+    });
+  </script>
+</body>
+</html>

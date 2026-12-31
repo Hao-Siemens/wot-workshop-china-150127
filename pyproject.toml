@@ -1,0 +1,10 @@
+[project]
+name = "wot-workshop"
+version = "1.0.0"
+description = "Write your first WoT Thing Description and your first WoT application"
+# On Windows, a wotpy dependency (cbor-diag) only ships wheels for Python 3.13+.
+requires-python = ">=3.13,<3.15"
+dependencies = ["wotpy==0.21.0"]
+
+[tool.uv]
+package = false
