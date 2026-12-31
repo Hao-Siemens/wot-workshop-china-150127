@@ -28,7 +28,7 @@ No internet, or GitHub and PyPI blocked? See [INSTALL.md](INSTALL.md).
 
 Keep the coffee machine running in one terminal. Use a second terminal for the rest.
 
-1. Open [my_app.py](my_app.py) and fill TODO 1 to 5.
+1. Open [my_app.py](my_app.py) and fill `TODO` 1 to 5.
 2. Run `uv run my_app.py` and open <http://localhost:8000>. You see a simple web page for your coffee machine.
 3. Let your AI assistant improve [ui/index.html](ui/index.html). Use the prompts in [PROMPTS.md](PROMPTS.md), and reload the browser after.
 

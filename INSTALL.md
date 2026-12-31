@@ -42,7 +42,7 @@ It does not work on Intel Macs or Windows on ARM.
 3. Copy the workshop folder with `install/offline/` to a USB stick or a file share. Leave out `.git`, `.venv`, `solutions`, `slides`, `__pycache__` and `.vscode`. On Windows, change both paths and run:
 
    ```powershell
-   robocopy "D:\Project\WoT GB\workshop" "E:\workshop" /E /XD .git .venv solutions slides __pycache__ .vscode
+   robocopy "D:\Project\WoT GB\workshop" "E:\path\to\export" /E /XD .git .venv solutions slides __pycache__ .vscode
    ```
 
 **Participant, without internet:**
